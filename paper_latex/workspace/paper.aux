@@ -1,0 +1,85 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{Lee2021}
+\citation{Kocetkov2022}
+\citation{Broder1997}
+\citation{Manning2008}
+\citation{Zhang2023}
+\citation{Manning2008}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\citation{Colwell2009}
+\citation{Egghe2007,Herdan1956}
+\citation{Rodier2020}
+\citation{Broder1997}
+\citation{Manning2008,Zhang2023}
+\citation{Rodier2020}
+\citation{Zhang2023}
+\citation{Khan2025}
+\citation{Zhang2025}
+\citation{Egghe2007}
+\citation{Herdan1956}
+\citation{Serra2021}
+\citation{Lee2021,Kocetkov2022}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{3}{section.2}\protected@file@percent }
+\citation{Colwell2009}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Methods}{4}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Shingle Accumulation Curves and Heaps' Law}{4}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Why Character k-Shingles, Not Word k-Shingles?}{4}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Detector Variants}{4}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Evaluation Protocols}{5}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results}{5}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Beta-Distance: Fundamental Signal Strength}{5}{subsection.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Violin and box plots of $|\beta _A - \beta _B|$ for near-duplicate pairs ($n$=2000, median=0.0057, Q1=0.0022, Q3=0.0110) vs.\ random pairs ($n$=500, median=0.0267, Q1=0.0122, Q3=0.0479) from the 20-newsgroups benchmark. Median ratio = 4.8$\times $, Mann-Whitney U $p = 2.3\times 10^{-122}$, Cohen's $d = -1.44$, AUC = 0.839. The distributions are highly separated, confirming $\beta $-distance as a strong discriminative signal.}}{6}{figure.1}\protected@file@percent }
+\newlabel{fig:beta_dist}{{1}{6}{Violin and box plots of $|\beta _A - \beta _B|$ for near-duplicate pairs ($n$=2000, median=0.0057, Q1=0.0022, Q3=0.0110) vs.\ random pairs ($n$=500, median=0.0267, Q1=0.0122, Q3=0.0479) from the 20-newsgroups benchmark. Median ratio = 4.8$\times $, Mann-Whitney U $p = 2.3\times 10^{-122}$, Cohen's $d = -1.44$, AUC = 0.839. The distributions are highly separated, confirming $\beta $-distance as a strong discriminative signal}{figure.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Cross-validated performance on 20-Newsgroups (2500 pairs, 5-fold CV).}}{6}{table.1}\protected@file@percent }
+\newlabel{tab:newsgroups}{{1}{6}{Cross-validated performance on 20-Newsgroups (2500 pairs, 5-fold CV)}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Detector Performance: Cross-Validated Results}{6}{subsection.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Cross-validated performance on CC-News (600 pairs, 5-fold CV).}}{6}{table.2}\protected@file@percent }
+\newlabel{tab:ccnews}{{2}{6}{Cross-validated performance on CC-News (600 pairs, 5-fold CV)}{table.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces F1-score comparison across edit rate regimes (5\%, 10\%, 20\%, 30\%, and random pairs) for three detectors: MinHash-only, SAC pre-filter, and Logistic combiner. MinHash F1 drops to 0.0 at 20--30\% edit rates; SAC pre-filter similarly fails; logistic combiner maintains perfect F1=1.0 across all challenging regimes, demonstrating $\beta $'s ability to recover near-duplicates when Jaccard similarity becomes uninformative.}}{7}{figure.2}\protected@file@percent }
+\newlabel{fig:editrate}{{2}{7}{F1-score comparison across edit rate regimes (5\%, 10\%, 20\%, 30\%, and random pairs) for three detectors: MinHash-only, SAC pre-filter, and Logistic combiner. MinHash F1 drops to 0.0 at 20--30\% edit rates; SAC pre-filter similarly fails; logistic combiner maintains perfect F1=1.0 across all challenging regimes, demonstrating $\beta $'s ability to recover near-duplicates when Jaccard similarity becomes uninformative}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Performance by Edit Rate}{7}{subsection.4.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Detector F1 by edit rate on 20-Newsgroups benchmark.}}{7}{table.3}\protected@file@percent }
+\newlabel{tab:editrate}{{3}{7}{Detector F1 by edit rate on 20-Newsgroups benchmark}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Ablations and Baseline Comparisons}{7}{subsection.4.4}\protected@file@percent }
+\citation{Rodier2020}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Mean F1-score $\pm $1 std (5-fold CV) for seven detectors on the 600-pair CC-News benchmark: MinHash-word (0.956$\pm $0.024), MinHash-char (0.998$\pm $0.003), I-Match TF-IDF (0.955$\pm $0.022), Type-Token Ratio (0.668$\pm $0.002), Shannon entropy (0.668$\pm $0.002), SAC pre-filter (0.671$\pm $0.004), and Logistic combiner (0.997$\pm $0.004). Logistic combiner matches character-level MinHash and vastly outperforms single-feature baselines and corpus-frequency-aware methods.}}{8}{figure.3}\protected@file@percent }
+\newlabel{fig:baselines}{{3}{8}{Mean F1-score $\pm $1 std (5-fold CV) for seven detectors on the 600-pair CC-News benchmark: MinHash-word (0.956$\pm $0.024), MinHash-char (0.998$\pm $0.003), I-Match TF-IDF (0.955$\pm $0.022), Type-Token Ratio (0.668$\pm $0.002), Shannon entropy (0.668$\pm $0.002), SAC pre-filter (0.671$\pm $0.004), and Logistic combiner (0.997$\pm $0.004). Logistic combiner matches character-level MinHash and vastly outperforms single-feature baselines and corpus-frequency-aware methods}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Heaps' Law Fit Quality}{9}{subsection.4.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}Discussion}{9}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Why Does Beta Encode Near-Duplicate Structure?}{9}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Character vs.\ Word Shingles: The Critical Confound}{9}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Limitations}{9}{subsection.5.3}\protected@file@percent }
+\citation{Zhang2023}
+\citation{Rodier2020}
+\citation{Zhang2023}
+\bibstyle{plainnat}
+\bibdata{references}
+\bibcite{Broder1997}{{1}{1997}{{Broder}}{{}}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Practical Deployment Strategy}{10}{subsection.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Conclusion}{10}{section.6}\protected@file@percent }
+\bibcite{Colwell2009}{{2}{2009}{{Colwell}}{{}}}
+\bibcite{Egghe2007}{{3}{2007}{{Egghe}}{{}}}
+\bibcite{Herdan1956}{{4}{1956}{{Herdan}}{{}}}
+\bibcite{Khan2025}{{5}{2025}{{Khan et~al.}}{{Khan, Abshari, Chang, Bedathur, and Chen}}}
+\bibcite{Kocetkov2022}{{6}{2023}{{Kocetkov et~al.}}{{Kocetkov, Li, Allal, Li, Mou, Ferrandis, Jernite, Mitchell, Hughes, Wolf, Bahdanau, von Werra, and de~Vries}}}
+\bibcite{Lee2021}{{7}{2022}{{Lee et~al.}}{{Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch, and Carlini}}}
+\bibcite{Manning2008}{{8}{2008}{{Manning et~al.}}{{Manning, Raghavan, and Sch{\"u}tze}}}
+\bibcite{Rodier2020}{{9}{2020}{{Rodier and Carter}}{{}}}
+\bibcite{Serra2021}{{10}{2021}{{Serra-Peralta et~al.}}{{Serra-Peralta, Serr{\`a}, and Corral}}}
+\bibcite{Zhang2023}{{11}{2023}{{Zhang et~al.}}{{Zhang, Vallis, Bumin, Vakharia, and Bursztein}}}
+\bibcite{Zhang2025}{{12}{2025}{{Zhang et~al.}}{{Zhang, Qiao, Peng, and Deng}}}
+\gdef \@abspage@last{11}

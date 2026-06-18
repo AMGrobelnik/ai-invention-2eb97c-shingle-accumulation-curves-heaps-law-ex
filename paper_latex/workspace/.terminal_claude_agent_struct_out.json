@@ -1,0 +1,14 @@
+{
+  "title": "Shingle Accumulation Curves: Heaps-Law NDD Paper",
+  "summary": "Generated a complete 11-page LaTeX paper titled 'Shingle Accumulation Curves: Heaps-Law Exponents as Edit-Invariant Signals for Near-Duplicate Detection'. The paper includes: Abstract; Introduction with 4 numbered contributions and GitHub footnote URLs; Related Work covering MinHash, I-Match, RETSim, LSHBloom, MONO, Heaps Law, and LLM deduplication; Methods with SAC formulation, character vs word shingle analysis, and three detector variants; Results with Mann-Whitney statistics, two cross-validated performance tables (20-Newsgroups and CC-News), edit-rate breakdown table, and ablation analysis; Discussion covering why beta encodes near-duplicate structure, limitations (5 items), and deployment strategy; Conclusion with future work. All 3 figures from available_figures are included as figure* (full-width, 21:9 aspect ratio): fig2_v0.jpg (beta-distance violin plots), fig3_v0.jpg (detector F1 by edit rate), fig4_v0.jpg (CC-News baseline comparison). Bibliography built from 12 references via aii_semscholar_bib__fetch (7 fetched, 5 written manually for Broder 1997, Manning 2008, Colwell 2009, Rodier 2020, Khan 2025). Compiled successfully with pdflatex/bibtex/pdflatex/pdflatex to 11-page PDF (4.3MB). Visual review of all 11 pages confirmed clean layout with no formatting issues.",
+  "out_expected_files": {
+    "paper_tex_path": "paper.tex",
+    "paper_pdf_path": "paper.pdf",
+    "references_bib_path": "references.bib",
+    "figure_paths": [
+      "figures/fig2_v0.jpg",
+      "figures/fig3_v0.jpg",
+      "figures/fig4_v0.jpg"
+    ]
+  }
+}

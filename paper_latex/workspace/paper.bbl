@@ -1,0 +1,87 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Broder(1997)]{Broder1997}
+Andrei~Z. Broder.
+\newblock On the resemblance and containment of documents.
+\newblock In \emph{Proceedings of the Compression and Complexity of Sequences},
+  pages 21--29. IEEE, 1997.
+
+\bibitem[Colwell(2009)]{Colwell2009}
+Robert~K. Colwell.
+\newblock Species accumulation curves.
+\newblock In \emph{Measuring Biological Diversity}. Wiley-Blackwell, 2009.
+
+\bibitem[Egghe(2007)]{Egghe2007}
+Leo Egghe.
+\newblock Untangling {H}erdan's law and {H}eaps' law: Mathematical and
+  informetric arguments.
+\newblock \emph{Journal of the American Society for Information Science and
+  Technology}, 58\penalty0 (5):\penalty0 702--709, 2007.
+\newblock \doi{10.1002/asi.20524}.
+
+\bibitem[Herdan(1956)]{Herdan1956}
+Gustav Herdan.
+\newblock \emph{Language as Choice and Chance}.
+\newblock Noordhoff, Groningen, 1956.
+
+\bibitem[Khan et~al.(2025)Khan, Abshari, Chang, Bedathur, and Chen]{Khan2025}
+Arham Khan, Sara Abshari, Kevin Chang, Srikanta Bedathur, and Jiayi Chen.
+\newblock {LSHBloom}: Memory-efficient, extreme-scale document deduplication.
+\newblock \emph{Proceedings of the VLDB Endowment}, 19\penalty0 (1), 2025.
+
+\bibitem[Kocetkov et~al.(2023)Kocetkov, Li, Allal, Li, Mou, Ferrandis, Jernite,
+  Mitchell, Hughes, Wolf, Bahdanau, von Werra, and de~Vries]{Kocetkov2022}
+Denis Kocetkov, Raymond Li, Loubna~Ben Allal, Jia Li, Chenghao Mou,
+  Carlos~Mu{\~n}oz Ferrandis, Yacine Jernite, Margaret Mitchell, Sean Hughes,
+  Thomas Wolf, Dzmitry Bahdanau, Leandro von Werra, and Harm de~Vries.
+\newblock The stack: 3 {TB} of permissively licensed source code.
+\newblock \emph{Transactions on Machine Learning Research}, 2023.
+\newblock \doi{10.48550/arXiv.2211.15533}.
+
+\bibitem[Lee et~al.(2022)Lee, Ippolito, Nystrom, Zhang, Eck, Callison-Burch,
+  and Carlini]{Lee2021}
+Katherine Lee, Daphne Ippolito, A.~Nystrom, Chiyuan Zhang, D.~Eck, Chris
+  Callison-Burch, and Nicholas Carlini.
+\newblock Deduplicating training data makes language models better.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the Association
+  for Computational Linguistics (ACL)}, pages 8424--8445, 2022.
+\newblock \doi{10.18653/v1/2022.acl-long.577}.
+
+\bibitem[Manning et~al.(2008)Manning, Raghavan, and Sch{\"u}tze]{Manning2008}
+Christopher~D. Manning, Prabhakar Raghavan, and Hinrich Sch{\"u}tze.
+\newblock \emph{Introduction to Information Retrieval}.
+\newblock Cambridge University Press, 2008.
+
+\bibitem[Rodier and Carter(2020)]{Rodier2020}
+Simon Rodier and Dave Carter.
+\newblock Online near-duplicate detection of news articles.
+\newblock In \emph{Proceedings of the 12th Conference on Language Resources and
+  Evaluation (LREC 2020)}, pages 4748--4754, 2020.
+
+\bibitem[Serra-Peralta et~al.(2021)Serra-Peralta, Serr{\`a}, and
+  Corral]{Serra2021}
+Marc Serra-Peralta, Joan Serr{\`a}, and {\'A}lvaro Corral.
+\newblock {H}eaps' law and vocabulary richness in the history of classical
+  music harmony.
+\newblock \emph{EPJ Data Science}, 10, 2021.
+\newblock \doi{10.1140/epjds/s13688-021-00293-8}.
+
+\bibitem[Zhang et~al.(2023)Zhang, Vallis, Bumin, Vakharia, and
+  Bursztein]{Zhang2023}
+Marina Zhang, Owen Vallis, Aysegul Bumin, Tanay Vakharia, and Elie Bursztein.
+\newblock {RETSim}: Resilient and efficient text similarity.
+\newblock \emph{arXiv preprint arXiv:2311.17264}, 2023.
+\newblock \doi{10.48550/arXiv.2311.17264}.
+
+\bibitem[Zhang et~al.(2025)Zhang, Qiao, Peng, and Deng]{Zhang2025}
+Yuheng Zhang, Miao Qiao, Zhencan Peng, and Dong Deng.
+\newblock Near-duplicate text alignment under weighted {Jaccard} similarity.
+\newblock \emph{arXiv preprint arXiv:2509.00627}, 2025.
+\newblock \doi{10.48550/arXiv.2509.00627}.
+
+\end{thebibliography}
