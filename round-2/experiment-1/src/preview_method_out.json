@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "dataset": "cc_news",
+    "n_pairs": 600,
+    "n_near_dup": 300,
+    "n_random": 300,
+    "n_folds": 5,
+    "random_seed": 42,
+    "shingle_k": 5,
+    "n_minhash_perm": 128,
+    "aggregate_results": {
+      "minhash_word": {
+        "mean_f1": 0.9562385038642806,
+        "std_f1": 0.024011910227802278,
+        "mean_auc": 0.9966666666666667,
+        "std_auc": 0.006666666666666687
+      },
+      "minhash_char": {
+        "mean_f1": 0.9983471074380166,
+        "std_f1": 0.0033057851239669312,
+        "mean_auc": 0.9966666666666667,
+        "std_auc": 0.0066666666666666315
+      },
+      "imatch": {
+        "mean_f1": 0.95450012924455,
+        "std_f1": 0.022258477550492765,
+        "mean_auc": 0.9966666666666667,
+        "std_auc": 0.006666666666666687
+      },
+      "ttr": {
+        "mean_f1": 0.6681564245810054,
+        "std_f1": 0.0018245733652016206,
+        "mean_auc": 0.4545,
+        "std_auc": 0.06772456927844295
+      },
+      "entropy": {
+        "mean_f1": 0.6681691213814117,
+        "std_f1": 0.0018402332125688815,
+        "mean_auc": 0.5535555555555556,
+        "std_auc": 0.030939207615923798
+      },
+      "sac_prefilter": {
+        "mean_f1": 0.6712079389537016,
+        "std_f1": 0.004403620654998071,
+        "mean_auc": 0.5683333333333334,
+        "std_auc": 0.04531780779896248
+      },
+      "logistic_combiner": {
+        "mean_f1": 0.996666435169109,
+        "std_f1": 0.004083002694454439,
+        "mean_auc": 0.9966666666666667,
+        "std_auc": 0.006666666666666676
+      }
+    },
+    "summary": {
+      "hypothesis_confirmed": true,
+      "key_findings": [
+        "SAC β-distance median ≈0.0135 for near-dup pairs vs ≈0.0169 for random pairs",
+        "Logistic combiner mean F1=0.997 vs MinHash-word-only mean F1=0.956 (ΔF1=+0.040)",
+        "SAC pre-filter mean F1=0.671 vs Logistic mean F1=0.997"
+      ]
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "cc_news",
+      "examples": [
+        {
+          "input": "{\"doc_a\": \"Girindra Nath Jha was born and raised in the tiny village of Chanka, a settlement in the state of Bihar in northern India, close to the Nepal border. It's mostly grassy fields and mud huts ...",
+          "output": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_0",
+          "metadata_edit_type": "word_substitution",
+          "metadata_edit_rate": "0.10",
+          "metadata_domain": "tpr.org",
+          "metadata_fold": "3",
+          "metadata_beta_distance": "0.013625831751522877",
+          "metadata_jaccard_word": "0.4219",
+          "metadata_jaccard_char": "0.6875",
+          "metadata_jaccard_imatch": "0.3828",
+          "metadata_ttr_distance": "0.0626",
+          "metadata_entropy_distance": "0.119",
+          "predict_minhash_word": "near_duplicate",
+          "predict_minhash_char": "near_duplicate",
+          "predict_imatch": "near_duplicate",
+          "predict_ttr": "near_duplicate",
+          "predict_entropy": "near_duplicate",
+          "predict_sac_prefilter": "near_duplicate",
+          "predict_logistic": "near_duplicate",
+          "metadata_confidence_logistic": "0.9992"
+        },
+        {
+          "input": "{\"doc_a\": \"The Bay County Sheriff\\u2019s Office has arrested four men from Atlanta after they allegedly hired local transients to cash fraudulent checks for them using stolen personal information. Thr...",
+          "output": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_1",
+          "metadata_edit_type": "sentence_reorder",
+          "metadata_edit_rate": "NA",
+          "metadata_domain": "baycommunitynews.com",
+          "metadata_fold": "4",
+          "metadata_beta_distance": "0.013672494528529033",
+          "metadata_jaccard_word": "0.3984",
+          "metadata_jaccard_char": "0.6797",
+          "metadata_jaccard_imatch": "0.3906",
+          "metadata_ttr_distance": "0.0197",
+          "metadata_entropy_distance": "0.0805",
+          "predict_minhash_word": "near_duplicate",
+          "predict_minhash_char": "near_duplicate",
+          "predict_imatch": "near_duplicate",
+          "predict_ttr": "near_duplicate",
+          "predict_entropy": "near_duplicate",
+          "predict_sac_prefilter": "near_duplicate",
+          "predict_logistic": "near_duplicate",
+          "metadata_confidence_logistic": "0.9991"
+        },
+        {
+          "input": "{\"doc_a\": \"\\u09e6 = 0, \\u09e7 = 1, \\u09e8 = 2, \\u09e9 = 3, \\u09ea = 4, \\u09eb = 5, \\u09ec = 6, \\u09ed = 7, \\u09ee = 8, \\u09ef = 9\\n\\u09cd = See example (Hasant/Viram) \\u09bc = * (Nukta) \\u02bc = ' (Ur...",
+          "output": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_2",
+          "metadata_edit_type": "word_substitution",
+          "metadata_edit_rate": "0.30",
+          "metadata_domain": "banglalive.com",
+          "metadata_fold": "2",
+          "metadata_beta_distance": "0.04283455749353271",
+          "metadata_jaccard_word": "0.0625",
+          "metadata_jaccard_char": "0.2812",
+          "metadata_jaccard_imatch": "0.0625",
+          "metadata_ttr_distance": "0.1538",
+          "metadata_entropy_distance": "0.3567",
+          "predict_minhash_word": "random",
+          "predict_minhash_char": "near_duplicate",
+          "predict_imatch": "random",
+          "predict_ttr": "near_duplicate",
+          "predict_entropy": "near_duplicate",
+          "predict_sac_prefilter": "near_duplicate",
+          "predict_logistic": "near_duplicate",
+          "metadata_confidence_logistic": "0.6716"
+        }
+      ]
+    }
+  ]
+}

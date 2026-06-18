@@ -1,0 +1,15 @@
+{
+  "title": "SAC-Enhanced Near-Duplicate Detection: MinHash + Heaps-law β Evaluation",
+  "layman_summary": "This experiment tests whether the rate of new vocabulary growth in a document (Heaps law beta) can improve a standard MinHash near-duplicate detector, finding that combining both signals boosts F1 from 0.665 to 0.891 on 2500 synthetic pairs.",
+  "summary": "Implemented and evaluated a Shingle Accumulation Curve (SAC) enhanced near-duplicate text detector against a MinHash baseline on 2500 synthetic pairs derived from 500 20-newsgroups documents.\n\nMETHOD: Three detectors were evaluated — (1) MinHash-only using 128-permutation MinHash with word 5-shingles and best Jaccard threshold sweep; (2) SAC pre-filter using Heaps-law β extracted from character 5-shingles to block dissimilar-β pairs before MinHash; (3) Logistic regression combiner using both MinHash Jaccard and |β_A - β_B| as features.\n\nDATA: 500 original 20-newsgroups documents with 4 near-duplicate variants each (5%, 10%, 20%, 30% word substitution + sentence reordering) plus 500 random non-duplicate pairs = 2500 total pairs.\n\nRESULTS:\n- MinHash-only: F1=0.665, P=1.000, R=0.498\n- SAC pre-filter: F1=0.664, P=1.000, R=0.497 (neutral vs MinHash-only)\n- Logistic combiner: F1=0.891, P=0.803, R=1.000 (ΔF1=+0.226 over MinHash)\n- β AUC=0.839 (strong signal), Mann-Whitney p=2.3e-122, Cohen's d=1.036\n- Median β-distance: near-dup=0.0056, random=0.0267 (ratio 4.8×)\n\nVERDICT: CONFIRM — β signal is strongly discriminative (AUC=0.839) and the logistic combiner achieves ΔF1=+0.226. The SAC pre-filter alone does not improve F1 (precision/recall tradeoff neutralized), but β as a complementary feature in logistic regression produces a large improvement.\n\nKEY FINDING: Character-level 5-shingles (not word-level) are required for meaningful Heaps β variation across documents. Word k-shingles approach β→1 for short documents since most k-grams are unique.",
+  "out_expected_files": {
+    "script": "method.py",
+    "full_output": "full_method_out.json",
+    "mini_output": "mini_method_out.json",
+    "preview_output": "preview_method_out.json"
+  },
+  "upload_ignore_regexes": [
+    "(^|/)__pycache__/",
+    "(^|/)\\.venv/"
+  ]
+}

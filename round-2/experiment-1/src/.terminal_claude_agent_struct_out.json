@@ -1,0 +1,14 @@
+{
+  "title": "SAC+MinHash Near-Duplicate Detection with Multi-Baseline Validation on CC-News",
+  "layman_summary": "This experiment tests if combining a text's shingle accumulation curve (Heaps' beta) with MinHash similarity better detects near-duplicate news articles than MinHash alone, comparing seven detectors on 600 CC-News pairs.",
+  "summary": "Implements and evaluates a Shingle Accumulation Curve (SAC)-based near-duplicate detector on 600 CC-News pairs (300 near-duplicate with controlled edits at 5/10/20/30% word substitution, sentence reordering, paragraph deletion; 300 length-matched random pairs) using stratified 5-fold cross-validation (random_state=42). Seven detectors are compared: (1) MinHash word (word 5-shingles, 128 permutations, Jaccard threshold sweep); (2) MinHash char (character 5-shingles, 128 permutations); (3) I-Match (IDF-weighted word shingles, top-500 by IDF per fold); (4) TTR distance; (5) Shannon entropy distance; (6) SAC pre-filter (|β_A - β_B| threshold sweep, Heaps law via log-linear polyfit); (7) Logistic combiner (jaccard_word + jaccard_char + beta_distance + jaccard_imatch features, StandardScaler + LogisticRegression). Results on full 600 pairs: Logistic combiner F1=0.997±0.004 AUC=0.997 (best), MinHash char F1=0.998±0.003, MinHash word F1=0.956±0.024, I-Match F1=0.955±0.022, SAC pre-filter alone F1=0.671±0.004 (weak standalone discriminator), TTR F1=0.668±0.002, Entropy F1=0.668±0.002. Key finding: SAC β-distance alone is weak as a near-duplicate discriminator, but combining it with Jaccard features in a logistic regressor achieves near-perfect detection. The logistic combiner outperforms all single-feature baselines, confirming the hypothesis that multi-feature combination is the operative mechanism. Character-level MinHash is the strongest single-feature baseline. Output files: method_out.json (detailed per-fold results + per-pair predictions in custom format), full_method_out.json (exp_gen_sol_out schema-compliant, 600 examples with all predict_* and metadata_* fields), plus mini and preview variants.",
+  "out_expected_files": {
+    "script": "method.py",
+    "full_output": "full_method_out.json",
+    "mini_output": "mini_method_out.json",
+    "preview_output": "preview_method_out.json"
+  },
+  "upload_ignore_regexes": [
+    "(^|/)full_full_method_out\\.json$"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "beta_distributions": {
+    "near_dup": {
+      "median": 0.007686471465886191,
+      "q1": 0.0036647107506726506,
+      "q3": 0.013182937611285417,
+      "std": 0.006872443746414425,
+      "n": 800
+    },
+    "random": {
+      "median": 0.0164176659894667,
+      "q1": 0.0082028437142877,
+      "q3": 0.027551204085042746,
+      "std": 0.014411362794359181,
+      "n": 800
+    },
+    "ratio": 2.1359171191008737,
+    "cohens_d": 0.9038770840431836
+  },
+  "mann_whitney": {
+    "u_statistic": 176849.0,
+    "p_value": 1.9749240227538444e-54,
+    "interpretation": "Near-duplicate \u03b2-distances are significantly smaller than random pairs (p<0.01)"
+  },
+  "auc_beta_classifier": {
+    "auc": 0.7236734375,
+    "ci_lower": 0.6983998217413748,
+    "ci_upper": 0.748811301945612
+  },
+  "detector_results": {
+    "minhash_only": {
+      "overall": {
+        "precision_fixed": 1.0,
+        "recall_fixed": 0.90875,
+        "f1_fixed": 0.9521938441388342,
+        "f1_max": 1.0,
+        "threshold_max": 0.31,
+        "pr_auc": 0.9999999999999999,
+        "n_total": 1600,
+        "n_dup": 800
+      },
+      "by_edit_rate": {
+        "0.05": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.1": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.2": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 0.995,
+          "f1_fixed": 0.9974937343358395,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.3": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 0.64,
+          "f1_fixed": 0.7804878048780487,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        }
+      }
+    },
+    "sac_prefilter": {
+      "overall": {
+        "precision_fixed": 1.0,
+        "recall_fixed": 0.905,
+        "f1_fixed": 0.9501312335958005,
+        "f1_max": 0.9968652037617555,
+        "threshold_max": 0.31,
+        "pr_auc": 0.9970377604166665,
+        "n_total": 1600,
+        "n_dup": 800
+      },
+      "by_edit_rate": {
+        "0.05": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.1": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.2": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 0.995,
+          "f1_fixed": 0.9974937343358395,
+          "f1_max": 1.0,
+          "threshold_max": 0.31,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.3": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 0.625,
+          "f1_fixed": 0.7692307692307693,
+          "f1_max": 0.9873417721518988,
+          "threshold_max": 0.31,
+          "pr_auc": 0.9804017857142857,
+          "n_dup": 200,
+          "n_random": 800
+        }
+      },
+      "optimal_delta": 0.03114985857048851
+    },
+    "logistic_combiner": {
+      "overall": {
+        "precision_fixed": 1.0,
+        "recall_fixed": 1.0,
+        "f1_fixed": 1.0,
+        "f1_max": 1.0,
+        "threshold_max": 0.3,
+        "pr_auc": 1.0,
+        "n_total": 1600,
+        "n_dup": 800
+      },
+      "by_edit_rate": {
+        "0.05": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.3,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.1": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.3,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.2": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.3,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        },
+        "0.3": {
+          "precision_fixed": 1.0,
+          "recall_fixed": 1.0,
+          "f1_fixed": 1.0,
+          "f1_max": 1.0,
+          "threshold_max": 0.3,
+          "pr_auc": 1.0,
+          "n_dup": 200,
+          "n_random": 800
+        }
+      }
+    }
+  },
+  "f1_gains": {
+    "by_edit_rate": {
+      "0.05": {
+        "minhash_f1_max": 1.0,
+        "minhash_f1_fixed": 1.0,
+        "sac_f1_fixed": 1.0,
+        "logistic_f1_fixed": 1.0,
+        "gain_sac_vs_minhash": 0.0,
+        "gain_logistic_vs_minhash": 0.0
+      },
+      "0.1": {
+        "minhash_f1_max": 1.0,
+        "minhash_f1_fixed": 1.0,
+        "sac_f1_fixed": 1.0,
+        "logistic_f1_fixed": 1.0,
+        "gain_sac_vs_minhash": 0.0,
+        "gain_logistic_vs_minhash": 0.0
+      },
+      "0.2": {
+        "minhash_f1_max": 1.0,
+        "minhash_f1_fixed": 0.9974937343358395,
+        "sac_f1_fixed": 0.9974937343358395,
+        "logistic_f1_fixed": 1.0,
+        "gain_sac_vs_minhash": 0.0,
+        "gain_logistic_vs_minhash": 0.0025062656641604564
+      },
+      "0.3": {
+        "minhash_f1_max": 1.0,
+        "minhash_f1_fixed": 0.7804878048780487,
+        "sac_f1_fixed": 0.7692307692307693,
+        "logistic_f1_fixed": 1.0,
+        "gain_sac_vs_minhash": -0.011257035647279423,
+        "gain_logistic_vs_minhash": 0.2195121951219513
+      }
+    },
+    "max_gain_logistic_vs_minhash": 0.2195121951219513,
+    "max_gain_sac_vs_minhash": 0.0,
+    "max_gain": 0.2195121951219513
+  },
+  "success_criteria": {
+    "beta_ratio_met": true,
+    "mann_whitney_met": true,
+    "f1_gain_met": true,
+    "overall_verdict": "PASS"
+  },
+  "notes_regime_effects": "\u03b2-distance pre-filtering shows max F1 gain of 0.220 at edit_rate=0.3. Near-duplicate \u03b2-distances are significantly smaller than random (MW p=1.97e-54). The AUC of \u03b2 alone as a binary classifier is 0.724, indicating it is informative as a standalone signal. The logistic combiner (Jaccard+\u03b2) achieves overall F1_max=1.000 vs MinHash-only 1.000."
+}

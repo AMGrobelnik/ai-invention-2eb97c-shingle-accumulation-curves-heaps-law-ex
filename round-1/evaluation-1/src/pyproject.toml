@@ -1,0 +1,18 @@
+[project]
+name = "eval-minhash-sac"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "click==8.4.1",
+    "datasketch==1.10.0",
+    "joblib==1.5.3",
+    "loguru==0.7.3",
+    "narwhals==2.22.1",
+    "nltk==3.9.4",
+    "numpy==2.4.6",
+    "regex==2026.5.9",
+    "scikit-learn==1.9.0",
+    "scipy==1.17.1",
+    "threadpoolctl==3.6.0",
+    "tqdm==4.68.3",
+]

@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "method_name": "SAC-Enhanced Near-Duplicate Detection",
+    "description": "Shingle Accumulation Curve (SAC) Heaps-law β extraction combined with MinHash Jaccard similarity for near-duplicate text detection.",
+    "parameters": {
+      "k_shingle_word_minhash": 5,
+      "k_shingle_char_sac": 5,
+      "minhash_permutations": 128,
+      "corpus_size": 500,
+      "num_all_texts": 2500,
+      "num_pairs": 2500,
+      "edit_rates": [
+        "5pct",
+        "10pct",
+        "20pct",
+        "30pct"
+      ],
+      "best_jaccard_threshold": 0.3,
+      "best_sac_delta": 0.05
+    },
+    "evaluation_summary": {
+      "minhash_only_f1": 0.664886515353805,
+      "sac_prefilter_best_f1": 0.663994655978624,
+      "logistic_best_f1": 0.8906702293475841,
+      "f1_improvement": {
+        "sac_prefilter": -0.000892,
+        "logistic": 0.225784
+      },
+      "hypothesis_verdict": "CONFIRM"
+    },
+    "detailed_metrics": {
+      "minhash_only": {
+        "overall": {
+          "precision": 1.0,
+          "recall": 0.498,
+          "f1": 0.664886515353805
+        },
+        "by_edit_rate": {
+          "5pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "10pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 0.992,
+            "f1": 0.9959839357429718
+          },
+          "20pct": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "30pct": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "random": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "sac_prefilter": {
+        "best_delta": 0.05,
+        "overall": {
+          "precision": 1.0,
+          "recall": 0.497,
+          "f1": 0.663994655978624
+        },
+        "by_edit_rate": {
+          "5pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "10pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 0.988,
+            "f1": 0.993963782696177
+          },
+          "20pct": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "30pct": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "random": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "delta_sweep": {
+          "best_delta": 0.05,
+          "best_f1": 0.43260188087774293,
+          "by_delta": {
+            "delta_0.05": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            },
+            "delta_0.10": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            },
+            "delta_0.15": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            },
+            "delta_0.20": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            },
+            "delta_0.25": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            },
+            "delta_0.30": {
+              "precision": 1.0,
+              "recall": 0.276,
+              "f1": 0.43260188087774293
+            }
+          }
+        }
+      },
+      "logistic_combiner": {
+        "overall_all_pairs": {
+          "precision": 0.8028904054596547,
+          "recall": 1.0,
+          "f1": 0.8906702293475841
+        },
+        "overall_test_set": {
+          "precision": 0.8042895442359249,
+          "recall": 1.0,
+          "f1": 0.8915304606240714
+        },
+        "by_edit_rate": {
+          "5pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "10pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "20pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "30pct": {
+            "n": 500,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "random": {
+            "n": 500,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "fallback_used": false
+      },
+      "improvements": {
+        "f1_delta_vs_minhash": {
+          "sac_prefilter": -0.000892,
+          "logistic": 0.225784
+        }
+      }
+    },
+    "statistical_tests": {
+      "beta_mann_whitney_p": 2.325851619106366e-122,
+      "beta_auc_classifier": 0.8391810000000001,
+      "median_ratio_dup_vs_random": 4.79654045443388,
+      "cohens_d": 1.0356923910255156,
+      "median_beta_dist_neardup": 0.005574640040055701,
+      "median_beta_dist_random": 0.026738986475830617
+    },
+    "beta_distribution": {
+      "mean": 0.9354298461510647,
+      "std": 0.03409223996714853,
+      "min": 0.6196470330740009,
+      "max": 1.0818133710104723,
+      "fallback_fraction": 0.0
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "20newsgroups_synthetic_neardup",
+      "examples": [
+        {
+          "input": "pair_id=nd_0_5pct edit_type=5pct len_a=137 len_b=137 jaccard=0.6641 beta_dist=0.0020",
+          "output": "1",
+          "predict_minhash_only": "1",
+          "predict_sac_prefilter": "1",
+          "predict_logistic": "1",
+          "metadata_pair_id": "nd_0_5pct",
+          "metadata_edit_type": "5pct",
+          "metadata_label": "1",
+          "metadata_jaccard_sim": "0.664062",
+          "metadata_beta_distance": "0.002036",
+          "metadata_beta_a": "0.960266",
+          "metadata_beta_b": "0.958229",
+          "metadata_r2_a": "0.9996",
+          "metadata_r2_b": "0.9997",
+          "metadata_length_a": "137",
+          "metadata_length_b": "137"
+        },
+        {
+          "input": "pair_id=nd_0_10pct edit_type=10pct len_a=137 len_b=137 jaccard=0.3828 beta_dist=0.0084",
+          "output": "1",
+          "predict_minhash_only": "1",
+          "predict_sac_prefilter": "1",
+          "predict_logistic": "1",
+          "metadata_pair_id": "nd_0_10pct",
+          "metadata_edit_type": "10pct",
+          "metadata_label": "1",
+          "metadata_jaccard_sim": "0.382812",
+          "metadata_beta_distance": "0.008423",
+          "metadata_beta_a": "0.960266",
+          "metadata_beta_b": "0.968688",
+          "metadata_r2_a": "0.9996",
+          "metadata_r2_b": "0.9998",
+          "metadata_length_a": "137",
+          "metadata_length_b": "137"
+        },
+        {
+          "input": "pair_id=nd_0_20pct edit_type=20pct len_a=137 len_b=137 jaccard=0.0938 beta_dist=0.0050",
+          "output": "1",
+          "predict_minhash_only": "0",
+          "predict_sac_prefilter": "0",
+          "predict_logistic": "1",
+          "metadata_pair_id": "nd_0_20pct",
+          "metadata_edit_type": "20pct",
+          "metadata_label": "1",
+          "metadata_jaccard_sim": "0.09375",
+          "metadata_beta_distance": "0.00502",
+          "metadata_beta_a": "0.960266",
+          "metadata_beta_b": "0.965285",
+          "metadata_r2_a": "0.9996",
+          "metadata_r2_b": "0.9995",
+          "metadata_length_a": "137",
+          "metadata_length_b": "137"
+        }
+      ]
+    }
+  ]
+}

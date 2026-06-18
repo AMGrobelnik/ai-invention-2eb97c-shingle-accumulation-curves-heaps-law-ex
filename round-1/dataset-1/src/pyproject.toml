@@ -1,0 +1,21 @@
+[project]
+name = "sac-benchmark-dataset"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets==5.0.0",
+    "loguru==0.7.3",
+    "huggingface_hub==1.16.1",
+    "pyarrow==24.0.0",
+    "fsspec==2026.4.0",
+    "multiprocess==0.70.19",
+    "dill==0.4.1",
+    "xxhash==3.7.0",
+    "numpy==2.4.6",
+    "pandas==3.0.3",
+    "requests==2.34.2",
+    "tqdm==4.68.2",
+    "filelock==3.29.3",
+    "packaging==26.2",
+    "pyyaml==6.0.3",
+]

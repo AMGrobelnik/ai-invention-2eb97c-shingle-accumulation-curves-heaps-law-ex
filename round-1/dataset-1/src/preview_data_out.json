@@ -1,0 +1,39 @@
+{
+  "datasets": [
+    {
+      "dataset": "cc_news",
+      "examples": [
+        {
+          "input": "{\"doc_a\": \"Girindra Nath Jha was born and raised in the tiny village of Chanka, a settlement in the state of Bihar in northern India, close to the Nepal border. It's mostly grassy fields and mud huts ...",
+          "output": "near_duplicate",
+          "metadata_label": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_0",
+          "metadata_source": "cc_news",
+          "metadata_domain": "tpr.org",
+          "metadata_edit_type": "word_substitution",
+          "metadata_edit_rate": "0.10"
+        },
+        {
+          "input": "{\"doc_a\": \"The Bay County Sheriff\\u2019s Office has arrested four men from Atlanta after they allegedly hired local transients to cash fraudulent checks for them using stolen personal information. Thr...",
+          "output": "near_duplicate",
+          "metadata_label": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_1",
+          "metadata_source": "cc_news",
+          "metadata_domain": "baycommunitynews.com",
+          "metadata_edit_type": "sentence_reorder",
+          "metadata_edit_rate": "NA"
+        },
+        {
+          "input": "{\"doc_a\": \"\\u09e6 = 0, \\u09e7 = 1, \\u09e8 = 2, \\u09e9 = 3, \\u09ea = 4, \\u09eb = 5, \\u09ec = 6, \\u09ed = 7, \\u09ee = 8, \\u09ef = 9\\n\\u09cd = See example (Hasant/Viram) \\u09bc = * (Nukta) \\u02bc = ' (Ur...",
+          "output": "near_duplicate",
+          "metadata_label": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_2",
+          "metadata_source": "cc_news",
+          "metadata_domain": "banglalive.com",
+          "metadata_edit_type": "word_substitution",
+          "metadata_edit_rate": "0.30"
+        }
+      ]
+    }
+  ]
+}

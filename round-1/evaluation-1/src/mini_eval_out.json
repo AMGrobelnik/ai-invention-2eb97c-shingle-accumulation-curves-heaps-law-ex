@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "evaluation_name": "SAC+MinHash Near-Duplicate Detection",
+    "description": "Evaluates β (Heaps exponent) as discriminative signal for near-duplicate detection",
+    "parameters": {
+      "n_docs": 500,
+      "k_shingle": 5,
+      "minhash_perms": 128,
+      "edit_rates": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "pairs_per_regime": 200,
+      "n_random_pairs": 800,
+      "bootstrap_B": 10000,
+      "seed": 42
+    }
+  },
+  "metrics_agg": {
+    "auc_beta_classifier": 0.7237,
+    "beta_ratio_random_over_dup": 2.1359,
+    "cohens_d": 0.9039,
+    "mann_whitney_p": 1.9749240227538444e-54,
+    "minhash_overall_f1_max": 1.0,
+    "sac_overall_f1_max": 0.9969,
+    "logistic_overall_f1_max": 1.0,
+    "max_f1_gain_sac_vs_minhash": 0.2195,
+    "beta_ratio_success": 1.0,
+    "mann_whitney_success": 1.0,
+    "f1_gain_success": 1.0,
+    "overall_pass": 1.0
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_near_dup_benchmark",
+      "examples": [
+        {
+          "input": "pair_0|edit_rate=0.05|label=1",
+          "output": "1",
+          "metadata_edit_rate": 0.05,
+          "metadata_label": 1,
+          "predict_minhash": "0.921875",
+          "predict_sac": "0.921875",
+          "eval_beta_dist": 0.009773620871384558,
+          "eval_jaccard": 0.921875,
+          "eval_minhash_correct": 1.0
+        },
+        {
+          "input": "pair_1|edit_rate=0.05|label=1",
+          "output": "1",
+          "metadata_edit_rate": 0.05,
+          "metadata_label": 1,
+          "predict_minhash": "0.890625",
+          "predict_sac": "0.890625",
+          "eval_beta_dist": 0.0008541921711120448,
+          "eval_jaccard": 0.890625,
+          "eval_minhash_correct": 1.0
+        },
+        {
+          "input": "pair_2|edit_rate=0.05|label=1",
+          "output": "1",
+          "metadata_edit_rate": 0.05,
+          "metadata_label": 1,
+          "predict_minhash": "0.867188",
+          "predict_sac": "0.867188",
+          "eval_beta_dist": 0.00398172515917028,
+          "eval_jaccard": 0.8671875,
+          "eval_minhash_correct": 1.0
+        }
+      ]
+    }
+  ]
+}

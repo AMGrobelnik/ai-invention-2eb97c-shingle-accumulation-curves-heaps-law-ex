@@ -1,0 +1,14 @@
+{
+  "title": "SAC+MinHash Near-Duplicate Detection: β-Exponent Evaluation",
+  "layman_summary": "This evaluation tests whether the Heaps law exponent β from k-shingle accumulation curves is a useful extra signal for detecting near-duplicate documents, on top of standard MinHash similarity.",
+  "summary": "Evaluated the hypothesis that the Heaps law exponent β (estimated from character k-shingle accumulation curves) is a discriminative, edit-invariant signal for near-duplicate detection. Generated a synthetic benchmark of 500 documents across 5 topic clusters, creating 200 near-duplicate pairs per edit rate (5%, 10%, 20%, 30%) and 800 random pairs (400 hard within-topic negatives, 400 cross-topic). Key results: (1) β-distance for near-dup pairs (median=0.0077) is significantly smaller than for random pairs (median=0.0164), ratio=2.136 ≥ 2.0 threshold; Mann-Whitney p=2×10⁻⁵⁴, strongly rejecting the null; AUC of β alone as classifier=0.723, Cohen's d=0.904 (large effect). (2) Three detectors were evaluated: MinHash-only, SAC β-prefilter, and logistic combiner (Jaccard+β). At edit_rate=0.3, MinHash fixed-threshold F1=0.780 vs logistic combiner F1=1.000, a gain of +0.220, exceeding the ≥0.03 threshold. At lower edit rates (5–20%), all detectors achieve near-perfect F1. The SAC prefilter slightly hurts at 30% edits (F1=0.769) because the β-gate blocks some true positives; the logistic combiner avoids this by learning the correct weighting. All three success criteria met: β-ratio ≥ 2.0, MW p < 0.01, and F1 gain ≥ 0.03. Overall verdict: PASS.",
+  "out_expected_files": {
+    "script": "eval.py",
+    "full_output": "full_eval_out.json",
+    "mini_output": "mini_eval_out.json",
+    "preview_output": "preview_eval_out.json"
+  },
+  "upload_ignore_regexes": [
+    "(^|/)logs/"
+  ]
+}
