@@ -1,0 +1,39 @@
+{
+  "datasets": [
+    {
+      "dataset": "cc_news",
+      "examples": [
+        {
+          "input": "{\"doc_a\": \"Girindra Nath Jha was born and raised in the tiny village of Chanka, a settlement in the state of Bihar in northern India, close to the Nepal border. It's mostly grassy fields and mud huts with thatched roofs. It gets just seven hours of electricity per day and its first paved road arrived only last year. None of the homes have toilets.\\nAnd a lot of its 7,000 residents have gray hair.\\nBut not Jha, a 34-year-old who wears a cotton scarf around his neck and a happy smile on his face. He understands why other young people leave: \\\"The village doesn't offer them any kind of employment and they don't want to work in the fields.\\\"\\nIn India, being a farmer is considered to be backward unless you are a landowner, which means you control hundreds of acres and employ people to work in your fields. For poor villagers with very little land, the only discernible route to success is fleeing to somewhere else, either for education or for work.\\nThe plan doesn't always pan out, particularly when they don't have the skills to land better paying jobs. \\\"In big cities they end up becoming daily wage laborers,\\\" Jha notes.\", \"doc_b\": \"nightly Nath Jha portland born and raised in the tiny village of Chanka, a settlement in the state of Bihar in northern India, close to the Nepal border. It's mostly grassy fields and mud huts with thatched roofs. It gets just seven hours of electricity per day and olds first defining road arrived only last year. kristen of the homes have toilets. And a lot of its 7,000 residents have gray hair. But grab Jha, a 34-year-old who upgrades terrorist cotton treatments around his neck alleged a happy smile on dignified face. He understands why other young people leave: \\\"The village doesn't offer them any kind of employment and they don't want to work in the fields.\\\" In India, being a farmer is considered to be backward unless you are a landowner, which means you control hundreds of acres and employ people fuelling phelan in your fields. For poor villagers with very little land, the only discernible route to success is fleeing to somewhere else, either for education or for work. The plan optic always pan out, particularly when they don't have the skills to land better paying jobs. \\\"In big cooperation they end up becoming daily wage laborers,\\\" Jha notes.\"}",
+          "output": "near_duplicate",
+          "metadata_label": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_0",
+          "metadata_source": "cc_news",
+          "metadata_domain": "tpr.org",
+          "metadata_edit_type": "word_substitution",
+          "metadata_edit_rate": "0.10"
+        },
+        {
+          "input": "{\"doc_a\": \"The Bay County Sheriff's Office has arrested four men from Atlanta after they allegedly hired local transients to cash fraudulent checks for them using stolen personal information. Three transients have also been arrested for their participation. BCSO Criminal Investigations opened an investigation after deputies initially responded to a call from a local transient who claimed he had been robbed by two men. Investigators now believe that four black males came from Atlanta to the Destin area on October 1, 2017, and rented two vehicles.\", \"doc_b\": \"A traffic stop was done and Johnathan Johnson, age 22, and Germarco Johnson, age 27, cousins, were arrested. Although initially not forthcoming about the true circumstances surrounding the robbery, McNeight eventually told investigators how he got the money. A fraudulent check was created using McNeight's information and stolen routing numbers and checking account numbers. The other two suspects from Atlanta—Clarence Suggs and Reginald Hughes—picked up transient James Dean Riles, age 58, for the same purpose.\"}",
+          "output": "near_duplicate",
+          "metadata_label": "near_duplicate",
+          "metadata_pair_id": "cc_news_dup_1",
+          "metadata_source": "cc_news",
+          "metadata_domain": "baycommunitynews.com",
+          "metadata_edit_type": "sentence_reorder",
+          "metadata_edit_rate": "NA"
+        },
+        {
+          "input": "{\"doc_a\": \"The quick brown fox jumps over the lazy dog. This is a test document with several sentences. It contains information about a fictional animal and its movements. The document is designed to test near-duplicate detection algorithms. Multiple copies of this text have been created with minor modifications.\", \"doc_b\": \"The lazy dog was jumped over by the quick brown fox. This is a different test document with altered sentences. It has information about fictional animals and their movements across space. The algorithm for near-duplicate detection is being tested here. Various modified versions of this particular text have been produced.\"}",
+          "output": "non_duplicate",
+          "metadata_label": "non_duplicate",
+          "metadata_pair_id": "cc_news_ndup_0",
+          "metadata_source": "cc_news",
+          "metadata_domain": "example.com",
+          "metadata_edit_type": "none",
+          "metadata_edit_rate": "NA"
+        }
+      ]
+    }
+  ]
+}
